@@ -10,7 +10,21 @@ One window to start a Path of Exile or Path of Exile 2 session: the game, your t
 2. Open the folder and start **Home of Exile.exe**.
 3. Windows may show "Windows protected your PC", because the program is not signed. If you trust where you got it, choose **More info**, then **Run anyway**.
 
-On the first start it lists the well-known tools it finds on your PC and the usual websites.
+On the first start it looks for the Path of Exile tools you already have, and adds only the ones you tick. It reads names and folders on your PC and sends none of it anywhere. To search again later: **Settings**, then **Find my tools**.
+
+## Add a tool by hand
+
+1. **Find its file.** For an icon on the desktop or in the Start menu, right-click it and choose **Open file location**. For an AHK script, it is the `.ahk` file itself.
+2. **Drag it onto the window**, or press **Add** and click the box to browse.
+3. **Tick the presets** that should start it, for each game.
+4. **Press Add.** You can change everything later with the ⋯ button on its row.
+
+Other things you can add from the same **Add** box:
+
+- **Website:** paste its address.
+- **GitHub project:** paste its link. The hub downloads it and offers its updates.
+- **Several sites at once:** save your open tabs in a bookmark folder (Ctrl+Shift+D), then choose **Browser tab set**.
+- **A command:** put it in a `.bat` file or a shortcut, and drag that.
 
 ## Use
 
