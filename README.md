@@ -51,7 +51,8 @@ Values that look like passwords, logins or account names are left empty. Scripts
 
 - Needs Windows 10 or 11, 64-bit. AHK scripts need [AutoHotkey](https://www.autohotkey.com/).
 - Play starts the Steam version of the game. With the standalone version, start the game yourself, or untick "Starts game" in Settings.
-- It contacts GitHub to look for tool updates, and websites once to get their icon. It sends nothing about you.
-- To update: right-click its tray icon, choose **Quit**, and replace the folder. Your setup is kept in `%LOCALAPPDATA%\HomeOfExile`.
+- It contacts GitHub to look for updates of your tools and of itself, and websites once to get their icon. It sends nothing about you.
+- To update: when a new version is out, a **New version** button appears next to Add. It downloads, restarts and keeps your setup. If the new version does not start, the previous one comes back.
+- Versions before 0.5.0 cannot do that yet: right-click the tray icon, choose **Quit**, and replace the folder once. Your setup is kept in `%LOCALAPPDATA%\HomeOfExile`.
 
 Not affiliated with Grinding Gear Games. Third-party licences are in the `licences` folder of the download.
