@@ -35,13 +35,13 @@ Other things you can add from the same **Add** box:
 
 ## Trade links
 
-The **Trade** tab keeps your searches from the official trade site, for each character.
+The **Trade** tab keeps your searches from the official trade site, by league and category.
 
 1. Search on the trade site and copy the address.
-2. Open the hub. It offers to save the link, with a name, note, tags and colour.
+2. Open the hub. It offers to save the link in the folder of its league, with a name, note, tags and colour.
 3. Click a link to open it, or open a whole category at once.
 
-All links of a character open in the league you set for it, so a new league takes one change. Tick what you bought and it folds away. A new character can take over links from an old one.
+Tick what you bought and it folds away. When a new league starts, add it from the league menu and choose which links of the old one to bring along: they then open in the new league.
 
 Trade links stay on your PC: **Export** leaves them out. The hub looks at the clipboard only when you open it, and only keeps a trade link you save.
 
