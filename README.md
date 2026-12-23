@@ -33,6 +33,20 @@ Other things you can add from the same **Add** box:
 - **Add** a program, AHK script, shortcut, zip, folder, website or GitHub project by dropping it on the window.
 - **Ctrl+Alt+H** shows or hides the window. You can change it in Settings.
 
+## Settings of your tools
+
+Open the ⋯ menu of a tool and choose **Settings**.
+
+- **Copies:** the hub keeps dated copies of a tool's settings, made when something changes and before every update. **Put back** returns to one of them.
+- **Values:** change the values of its `.ini` files, which is how most AHK scripts keep their settings.
+- If nothing is found, write the place under **Settings file or folder** in the same menu.
+
+## Move to another PC, or share your setup
+
+Under **Settings**, **Export** saves your list, presets, tool settings and own AHK scripts in one file. **Import** reads it on the other PC, or drop the file on the window.
+
+Values that look like passwords, logins or account names are left empty. Scripts go along as they are, so check your own before you share them. Only import files from people you trust: scripts and commands run on your PC.
+
 ## Good to know
 
 - Needs Windows 10 or 11, 64-bit. AHK scripts need [AutoHotkey](https://www.autohotkey.com/).
