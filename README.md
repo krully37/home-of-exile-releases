@@ -1,6 +1,6 @@
 # Home of Exile
 
-One window to start a Path of Exile or Path of Exile 2 session: the game, your third-party tools, Path of Building and your websites.
+One window to start a Path of Exile or Path of Exile 2 session: the game, your third-party tools, Path of Building, and shortcuts to your websites.
 
 **[Download the latest version](https://github.com/krully37/home-of-exile-releases/releases/latest)**
 
@@ -21,14 +21,14 @@ On the first start it looks for the Path of Exile tools you already have, and ad
 
 Other things you can add from the same **Add** box:
 
-- **Website:** paste its address.
+- **Website:** paste its address. It becomes a shortcut that opens in your browser.
 - **GitHub project:** paste its link. The hub downloads it and offers its updates.
 - **Several sites at once:** save your open tabs in a bookmark folder (Ctrl+Shift+D), then choose **Browser tab set**.
 - **A command:** put it in a `.bat` file or a shortcut, and drag that.
 
 ## Use
 
-- **Presets:** choose League start or Endgame under Play. Tick the tools and sites each one should start.
+- **Presets:** choose League start or Endgame under Play. Tick the tools each one should start. Websites open when you click them.
 - **Play** starts what is ticked. **Swap** closes what the other preset does not use. **Stop** closes the tools it started, never the game.
 - **Add** a program, AHK script, shortcut, zip, folder, website or GitHub project by dropping it on the window.
 - **Ctrl+Alt+H** shows or hides the window. You can change it in Settings.
