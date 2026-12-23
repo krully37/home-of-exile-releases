@@ -33,6 +33,22 @@ Other things you can add from the same **Add** box:
 - **Add** a program, AHK script, shortcut, zip, folder, website or GitHub project by dropping it on the window.
 - **Ctrl+Alt+H** shows or hides the window. You can change it in Settings.
 
+## Trade links
+
+The **Trade** tab keeps your searches from the official trade site, for each character.
+
+1. Search on the trade site and copy the address.
+2. Open the hub. It offers to save the link, with a name, note, tags and colour.
+3. Click a link to open it, or open a whole category at once.
+
+All links of a character open in the league you set for it, so a new league takes one change. Tick what you bought and it folds away. A new character can take over links from an old one.
+
+Trade links stay on your PC: **Export** leaves them out. The hub looks at the clipboard only when you open it, and only keeps a trade link you save.
+
+## News
+
+The **News** button lists official patch notes and balance posts of both games, and tells you when a new one appears. Choose what you hear about in Settings.
+
 ## Settings of your tools
 
 Open the ⋯ menu of a tool and choose **Settings**.
@@ -51,7 +67,7 @@ Values that look like passwords, logins or account names are left empty. Scripts
 
 - Needs Windows 10 or 11, 64-bit. AHK scripts need [AutoHotkey](https://www.autohotkey.com/).
 - Play starts the Steam version of the game. With the standalone version, start the game yourself, or untick "Starts game" in Settings.
-- It contacts GitHub to look for updates of your tools and of itself, and websites once to get their icon. It sends nothing about you.
+- It contacts GitHub to look for updates of your tools and of itself, websites once to get their icon, and the official Path of Exile sites for news and league names. It sends nothing about you.
 - To update: when a new version is out, a **New version** button appears next to Add. It downloads, restarts and keeps your setup. If the new version does not start, the previous one comes back.
 - Versions before 0.5.0 cannot do that yet: right-click the tray icon, choose **Quit**, and replace the folder once. Your setup is kept in `%LOCALAPPDATA%\HomeOfExile`.
 
