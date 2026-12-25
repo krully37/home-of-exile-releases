@@ -26,6 +26,18 @@ Other things you can add from the same **Add** box:
 - **Several sites at once:** save your open tabs in a bookmark folder (Ctrl+Shift+D), then choose **Browser tab set**.
 - **A command:** put it in a `.bat` file or a shortcut, and drag that.
 
+## Private projects
+
+For a tool on a private GitHub project, you need a GitHub account that was invited to it.
+
+1. Press **Add** and paste the project's link.
+2. Press **Copy code and open GitHub**, paste the code there and confirm. Once per PC.
+3. If it asks which file, take the recommended one, then press **Add**.
+
+The hub can only read, and never sees your password. The sign-in stays on your PC, encrypted, and is never part of an export. **Settings** has the button to sign out.
+
+**You own the project?** [Give the hub access to it](https://github.com/apps/home-of-exile/installations/new) once: choose **Only select repositories**, pick the project, and press Install. Your friends then get its updates.
+
 ## Use
 
 - **Presets:** choose League start or Endgame under Play. Tick the tools each one should start. Websites open when you click them.
@@ -67,7 +79,7 @@ Values that look like passwords, logins or account names are left empty. Scripts
 
 - Needs Windows 10 or 11, 64-bit. AHK scripts need [AutoHotkey](https://www.autohotkey.com/).
 - Play starts the Steam version of the game. With the standalone version, start the game yourself, or untick "Starts game" in Settings.
-- It contacts GitHub to look for updates of your tools and of itself, websites once to get their icon, and the official Path of Exile sites for news and league names. It sends nothing about you.
+- It contacts GitHub to look for updates of your tools and of itself, websites once to get their icon, and the official Path of Exile sites for news and league names. It sends nothing about you, except your GitHub sign-in to GitHub if you use private projects.
 - To update: when a new version is out, a **New version** button appears next to Add. It downloads, restarts and keeps your setup. If the new version does not start, the previous one comes back.
 - Versions before 0.5.0 cannot do that yet: right-click the tray icon, choose **Quit**, and replace the folder once. Your setup is kept in `%LOCALAPPDATA%\HomeOfExile`.
 
